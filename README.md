@@ -162,4 +162,4 @@ Through this project, I developed practical experience in:
 
 ---
 
-**Project developed as part of a Big Data / Data Engineering course.**
+**Project developed as part of a Big Data.**
