@@ -166,7 +166,7 @@ Through this project, I developed practical experience in:
 
 | Task | Responsible |
 |------|-------------|
-| Task 1,2,3,4,5 | Oussama Meddah |
-| Task 6,7,8,9 | Mohamed Djerouiti |
+|  1,2,3,4,5 | Oussama Meddah    |
+|  6,7,8,9   | Mohamed Djerouiti |
 
 **Project developed as part of a Big Data.**
