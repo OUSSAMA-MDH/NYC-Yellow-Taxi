@@ -167,7 +167,6 @@ Through this project, I developed practical experience in:
 | Task | Responsible |
 |------|-------------|
 | Task 1,2,3,4,5,6 | Oussama |
-
 | Task 7,8,9 | Mohamed |
 
 **Project developed as part of a Big Data.**
